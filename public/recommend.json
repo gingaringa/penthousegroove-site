@@ -7090,7 +7090,7 @@
     "date": "2026-12-14",
     "title": "ESTRELINHA / MUITO À VONTADE / QUE PENA / AQUARIUS – LUIZ CARLOS VINHAS",
     "comment": "<p>ボサ・トレスのピアニストとして知られるLuiz Carlos Vinhasによる、4曲をつないだメドレー。<br>軽やかなピアノが歌うように跳ねる、洒脱でスウィンギーなブラジリアン・ジャズ。</p><p>Nimble piano lines dance through a medley of tunes,<br>A track that swings with bossa-era elegance.</p>",
-    "apple_music_embed": "https://embed.music.apple.com/jp/album/estrelinha-muito-a-vontade-que-pena-aquarius/1608658223?i=1608658224",
+    "apple_music_embed": "",
     "season": ["spring", "summer"],
     "weather": ["sunny", "cloudy"],
     "mood": ["mid"],
@@ -7149,8 +7149,8 @@
     "season": ["summer", "spring"],
     "weather": ["sunny", "cloudy"],
     "mood": ["mid", "high"],
-    "country": ["Russia"],
-    "city": ["Moscow"]
+    "country": ["Estonia"],
+    "city": ["Tallinn"]
   },
   {
     "date": "2026-12-20",
@@ -7210,7 +7210,7 @@
   {
     "date": "2026-12-25",
     "title": "BRASIL NATIVO – MARCIA MARIA",
-    "comment": "<p>ブラジルのシンガー、Marcia Mariaが2008年のアルバム『Brasil Nativo』で届けたタイトル曲。<br>軽やかなパーカッションと柔らかな歌声が溶け合う、涼やかなブラジリアン・グルーヴ。</p><p>Light percussion and a velvet voice ride a gentle sway,<br>A track that breathes like a warm tropical breeze.</p>",
+    "comment": "<p>ブラジルのシンガー、Marcia Mariaが1987年のアルバム『Brasil Nativo』で届けたタイトル曲。<br>軽やかなパーカッションと柔らかな歌声が溶け合う、涼やかなブラジリアン・グルーヴ。</p><p>Light percussion and a velvet voice ride a gentle sway,<br>A track that breathes like a warm tropical breeze.</p>",
     "apple_music_embed": "https://embed.music.apple.com/jp/album/brasil-nativo/291808973?i=291808991",
     "season": ["summer", "spring"],
     "weather": ["sunny", "cloudy"],
@@ -7227,6 +7227,6 @@
     "weather": ["cloudy", "sunny"],
     "mood": ["low"],
     "country": ["Brazil"],
-    "city": ["Philadelphia"]
+    "city": ["Rio de Janeiro"]
   }
 ]

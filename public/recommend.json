@@ -7073,5 +7073,160 @@
     "mood": ["mid", "high"],
     "country": ["UK"],
     "city": ["London"]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "METRÓPOLE – CÉSAR MARIANO & CIA.",
+    "comment": "<p>1977年、ブラジルを代表するピアニストCésar Camargo Marianoが率いたバンドによる一曲。<br>疾走するリズムとエレピが都会の熱気を描き出す、ブラジリアン・ジャズファンク。</p><p>Electric piano and driving rhythms stir the city heat,<br>A track that races through a Brazilian metropolis.</p>",
+    "apple_music_embed": "",
+    "youtube_url": "https://www.youtube.com/watch?v=mR8UlUBeF8M",
+    "season": ["summer", "spring"],
+    "weather": ["sunny", "cloudy"],
+    "mood": ["high", "mid"],
+    "country": ["Brazil"],
+    "city": ["São Paulo"]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "ESTRELINHA / MUITO À VONTADE / QUE PENA / AQUARIUS – LUIZ CARLOS VINHAS",
+    "comment": "<p>ボサ・トレスのピアニストとして知られるLuiz Carlos Vinhasによる、4曲をつないだメドレー。<br>軽やかなピアノが歌うように跳ねる、洒脱でスウィンギーなブラジリアン・ジャズ。</p><p>Nimble piano lines dance through a medley of tunes,<br>A track that swings with bossa-era elegance.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/estrelinha-muito-a-vontade-que-pena-aquarius/1608658223?i=1608658224",
+    "season": ["spring", "summer"],
+    "weather": ["sunny", "cloudy"],
+    "mood": ["mid"],
+    "country": ["Brazil"],
+    "city": ["Rio de Janeiro"]
+  },
+  {
+    "date": "2026-12-15",
+    "title": "EMILY – THE SINGERS UNLIMITED",
+    "comment": "<p>1971年、Gene Puerlingらによる4人組ヴォーカル・グループが残したアルバム『A Capella』に収録された一曲。<br>多重録音で重ねられた繊細なハーモニーが溶け合う、極上のジャズ・コーラス。</p><p>Layered voices melt into silky harmonies,<br>A track that floats like a dream in the evening glow.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/emily/887909466?i=887909598",
+    "season": ["fall", "winter"],
+    "weather": ["cloudy", "rainy"],
+    "mood": ["low"],
+    "country": ["USA"],
+    "city": ["Chicago"]
+  },
+  {
+    "date": "2026-12-16",
+    "title": "LES CORNICHONS – NINO FERRER",
+    "comment": "<p>イタリア生まれのフランスのシンガー、Nino Ferrerが1966年に放ったヒット曲。<br>ユーモラスな歌とファンキーなグルーヴが弾む、ヨーロッパ産のポップ・ソウル。</p><p>Playful vocals ride a bouncy, funky groove,<br>A track that makes you grin like a summer morning.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/les-cornichons/1440761880?i=1440762451",
+    "season": ["spring", "summer"],
+    "weather": ["sunny", "cloudy"],
+    "mood": ["high", "mid"],
+    "country": ["France"],
+    "city": ["Paris"]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "DOMENICA ORE 16 – ALBERTO BALDAN BEMBO",
+    "comment": "<p>イタリアの作曲家Alberto Baldan Bemboが手がけた、映画音楽集『Io E Mara』に収録された一曲。<br>日曜午後の静けさを思わせる、メロウで優雅なイタリアン・ライブラリー・サウンド。</p><p>Soft strings and mellow keys drift through a quiet afternoon,<br>A track that lingers like a lazy Sunday.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/domenica-ore-16/1827995816?i=1827996665",
+    "season": ["fall", "spring"],
+    "weather": ["cloudy", "sunny"],
+    "mood": ["low"],
+    "country": ["Italy"],
+    "city": ["Milan"]
+  },
+  {
+    "date": "2026-12-18",
+    "title": "BRING YOUR SWEET STUFF HOME TO ME – THE POINTER SISTERS",
+    "comment": "<p>1977年、カリフォルニア州オークランド出身のPointer Sistersによるアルバム『Having a Party』収録曲。<br>しなやかなコーラスとファンキーなリズムが絡み合う、華やかなソウル・ナンバー。</p><p>Sassy harmonies ride a funky, sunlit groove,<br>A track that sparkles like a night out on the town.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/%E3%83%96%E3%83%AA%E3%83%B3%E3%82%B0-%E3%83%A6%E3%82%A2-%E3%82%B9%E3%82%A6%E3%82%A3%E3%83%BC%E3%83%88-%E3%82%B9%E3%82%BF%E3%83%83%E3%83%95-%E3%83%9B%E3%83%BC%E3%83%A0-%E3%83%88%E3%82%A5-%E3%83%9F%E3%83%BC/1443522733?i=1443522749",
+    "season": ["summer", "spring"],
+    "weather": ["sunny", "cloudy"],
+    "mood": ["high", "mid"],
+    "country": ["USA"],
+    "city": ["Oakland"]
+  },
+  {
+    "date": "2026-12-19",
+    "title": "VERTICAL – MISHA PANFILOV SOUND COMBO",
+    "comment": "<p>2023年のアルバム『Atlântico』に収録された、Misha Panfilov Sound Comboによる一曲。<br>ブラジリアン・ジャズを思わせる浮遊感と、ゆるやかに高まるグルーヴが心地よいモダン・ジャズ。</p><p>Floating keys and warm percussion build a slow-burning groove,<br>A track that rises like the sun over the Atlantic.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/vertical/1714254186?i=1714254187",
+    "season": ["summer", "spring"],
+    "weather": ["sunny", "cloudy"],
+    "mood": ["mid", "high"],
+    "country": ["Russia"],
+    "city": ["Moscow"]
+  },
+  {
+    "date": "2026-12-20",
+    "title": "G線上のアリア – 渡辺貞夫、宮沢昭ほか",
+    "comment": "<p>1968年、渡辺貞夫や宮沢昭ら日本のジャズ・メンが参加した『ラテン・バロック・コレクション』に収録された一曲。<br>バッハの名旋律がラテンのリズムに乗って軽やかに踊る、粋なジャズ・アレンジ。</p><p>Bach's famous melody sways to a Latin beat,<br>A track where baroque elegance meets Tokyo jazz.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/g%E7%B7%9A%E4%B8%8A%E3%81%AE%E3%82%A2%E3%83%AA%E3%82%A2/1777009159?i=1777009164",
+    "season": ["fall", "spring"],
+    "weather": ["sunny", "cloudy"],
+    "mood": ["mid"],
+    "country": ["Japan"],
+    "city": ["Tokyo"]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "TRYIN' TIMES – COURTNEY PINE",
+    "comment": "<p>1997年のアルバム『Underground』に収録された、UKジャズを代表するサックス奏者Courtney Pineの一曲。<br>ジャズとブレイクビーツが交わる、ヴォーカル入りのクラブ・ジャズ。</p><p>Breakbeats and sax weave through a smoky haze,<br>A track that pulses with late-night city soul.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/tryin-times/1442820381?i=1442820608",
+    "season": ["fall", "winter"],
+    "weather": ["cloudy", "rainy"],
+    "mood": ["mid", "high"],
+    "country": ["UK"],
+    "city": ["London"]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "DAY OLD SOCKS – SCARY GOLDINGS",
+    "comment": "<p>2018年、オルガン奏者Larry Goldingsと Scary Pocketsが組んだプロジェクト、Scary Goldingsによる一曲。<br>タイトなリズム隊とオルガンが転がる、ファンキーでグルーヴィーなジャズファンク。</p><p>Tight drums and a rolling organ lock into the pocket,<br>A track that grooves like a laid-back summer jam.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/day-old-socks/1544494976?i=1544494984",
+    "season": ["summer", "spring"],
+    "weather": ["sunny", "cloudy"],
+    "mood": ["high", "mid"],
+    "country": ["USA"],
+    "city": ["Los Angeles"]
+  },
+  {
+    "date": "2026-12-23",
+    "title": "THE VULTURE – LABI SIFFRE",
+    "comment": "<p>1973年のアルバム『Remember My Song』に収録された、英国のシンガーソングライターLabi Siffreの一曲。<br>ファンキーなベースと切れ味鋭いリズムが際立つ、ソウルフルなUKフォーク・ファンク。</p><p>A prowling bassline and sharp guitar cut through the dusk,<br>A track that moves with a cool, restless swagger.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/the-vulture-2006-remastered-version/693296466?i=693296475",
+    "season": ["fall", "winter"],
+    "weather": ["cloudy", "rainy"],
+    "mood": ["mid"],
+    "country": ["UK"],
+    "city": ["London"]
+  },
+  {
+    "date": "2026-12-24",
+    "title": "SOMETIMES I'M HAPPY – SUN RA",
+    "comment": "<p>1982年のアルバム『Celestial Love』に収録された、ジャズの異端児Sun Raによる一曲。<br>ゆったりと揺れるスウィングと温かなアンサンブルが広がる、宇宙的なジャズ・スタンダード。</p><p>Slow-swinging horns and warm piano drift through the stars,<br>A track that glows like a quiet evening sky.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/sometimes-im-happy/1694785634?i=1694785779",
+    "season": ["fall", "winter"],
+    "weather": ["cloudy", "rainy"],
+    "mood": ["low"],
+    "country": ["USA"],
+    "city": ["Philadelphia"]
+  },
+  {
+    "date": "2026-12-25",
+    "title": "BRASIL NATIVO – MARCIA MARIA",
+    "comment": "<p>ブラジルのシンガー、Marcia Mariaが2008年のアルバム『Brasil Nativo』で届けたタイトル曲。<br>軽やかなパーカッションと柔らかな歌声が溶け合う、涼やかなブラジリアン・グルーヴ。</p><p>Light percussion and a velvet voice ride a gentle sway,<br>A track that breathes like a warm tropical breeze.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/brasil-nativo/291808973?i=291808991",
+    "season": ["summer", "spring"],
+    "weather": ["sunny", "cloudy"],
+    "mood": ["mid", "high"],
+    "country": ["Brazil"],
+    "city": ["Rio de Janeiro"]
+  },
+  {
+    "date": "2026-12-26",
+    "title": "PHOTOGRAPH – ASTRUD GILBERTO",
+    "comment": "<p>1965年のアルバム『The Astrud Gilberto Album』に収録された、ボサノヴァの歌姫Astrud Gilbertoによるジョビンの名曲。<br>囁くような歌声と柔らかなギターが寄り添う、優しく切ないボサノヴァ。</p><p>A whispered voice and nylon guitar glide gently by,<br>A track that feels like a faded photograph in soft light.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/photograph/1469584204?i=1469584396",
+    "season": ["spring", "fall"],
+    "weather": ["cloudy", "sunny"],
+    "mood": ["low"],
+    "country": ["Brazil"],
+    "city": ["Philadelphia"]
   }
 ]

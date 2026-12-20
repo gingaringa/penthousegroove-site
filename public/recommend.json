@@ -7228,5 +7228,163 @@
     "mood": ["low"],
     "country": ["Brazil"],
     "city": ["Rio de Janeiro"]
+  },
+  {
+    "date": "2026-12-27",
+    "title": "WHY NOT SAMBA – WOJCIECH KAROLAK",
+    "comment": "<p>ポーランドの鍵盤奏者Wojciech Karolakが、1975年のアルバム『Easy!』に残した自作曲。<br>オルガンとホーンがサンバのリズムに乗って軽快に弾む、グルーヴィーなジャズ・サンバ。</p><p>Organ and horns bounce over a breezy samba beat,<br>A track that brings sunshine to a Warsaw winter.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/why-not-samba/1447285381?i=1447285387",
+    "season": ["spring", "summer"],
+    "weather": ["sunny", "cloudy"],
+    "mood": ["high"],
+    "country": ["Poland"],
+    "city": ["Warsaw"]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "FEARLESS (INSTRUMENTAL VERSION) – INCOGNITO",
+    "comment": "<p>UKアシッドジャズの雄Incognitoが、1999年のアルバム『No Time Like the Future』で発表した曲のインスト版。<br>歌がない分だけ演奏のうねりが際立つ、洗練されたジャズファンク。</p><p>Silky keys and a deep bassline take the lead,<br>A track that glides through the city after dark.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/fearless-instrumental-version/1669571463?i=1669571834",
+    "season": ["spring", "summer"],
+    "weather": ["sunny", "cloudy"],
+    "mood": ["mid", "high"],
+    "country": ["UK"],
+    "city": ["London"]
+  },
+  {
+    "date": "2026-12-29",
+    "title": "TIDES – NITIN SAWHNEY",
+    "comment": "<p>1999年のアルバム『Beyond Skin』に収録された、英国の音楽家Nitin Sawhneyによるインスト曲。<br>寄せては返す波のようなピアノが、切なさと希望のあいだを漂うダウンテンポ。</p><p>Piano ripples rise and fall like a quiet sea,<br>A track that drifts between heartbreak and hope.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/tides/1275032585?i=1275033639",
+    "amazon_url": "https://link.amazon/B0fF5LVY5",
+    "season": ["fall", "winter"],
+    "weather": ["cloudy", "rainy"],
+    "mood": ["low", "mid"],
+    "country": ["UK"],
+    "city": ["London"]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "COUNTRY LIVING – SUBLIMINAL CALM",
+    "comment": "<p>藤原ヒロシといとうせいこうのユニットが1992年の唯一のアルバムに残した、The Stylisticsの曲の日本語カバー。<br>ダブの余白と素朴な歌心が溶け合う、穏やかなメロウ・ソウル。</p><p>Soft dub echoes wrap around a gentle melody,<br>A track that dreams of a slower life far from town.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/%E3%82%AB%E3%83%B3%E3%83%88%E3%83%AA%E3%83%BC-%E3%83%AA%E3%83%93%E3%83%B3%E3%82%B0/354101398?i=354101595",
+    "amazon_url": "https://link.amazon/B0976XgVz",
+    "season": ["fall", "spring"],
+    "weather": ["cloudy", "sunny"],
+    "mood": ["low"],
+    "country": ["Japan"],
+    "city": ["Tokyo"]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "WHY DON'T YOU DO RIGHT – MARK MURPHY",
+    "comment": "<p>ジャズ・シンガーMark Murphyが、Riverside時代に吹き込んだブルージーなスタンダード。<br>小粋な歌いまわしと弾むリズムが冴える、ヒップなヴォーカル・ジャズ。</p><p>A sly voice struts over a snapping, bluesy swing,<br>A track that tips its hat and winks at midnight.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/why-dont-you-do-right/1443999608?i=1444000642",
+    "season": ["fall", "winter"],
+    "weather": ["cloudy", "rainy"],
+    "mood": ["mid", "high"],
+    "country": ["USA"],
+    "city": ["Syracuse"]
+  },
+  {
+    "date": "2027-01-01",
+    "title": "H2O – HIROSHI II HIROSHI",
+    "comment": "<p>藤原ヒロシと川辺ヒロシ（TOKYO No.1 SOUL SET）のユニットが、1993年の『Hiroshi II Hiroshi Vol. 1』に収めた一曲。<br>水面のように揺らぐ音が心地よい、和製バレアリックの名品。</p><p>Liquid tones shimmer over an unhurried beat,<br>A track that floats like light on still water.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/h2o/292630294?i=292630298",
+    "amazon_url": "https://link.amazon/B06gDX6KV",
+    "season": ["spring", "summer"],
+    "weather": ["sunny", "cloudy"],
+    "mood": ["mid"],
+    "country": ["Japan"],
+    "city": ["Tokyo"]
+  },
+  {
+    "date": "2027-01-02",
+    "title": "YOU'RE WELCOME, STOP ON BY – BOBBY BYRD & VICKI ANDERSON",
+    "comment": "<p>James Brownファミリーの歌姫Vicki AndersonとBobby Byrdによる、Bobby Womack作品のカバー。<br>力強い歌声と粘りのあるグルーヴが熱を帯びる、温かなファンキー・ソウル。</p><p>Fiery vocals simmer over a thick, rolling groove,<br>A track that leaves the door open all night long.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/%E3%83%A6%E3%82%A2%E3%83%BC-%E3%82%A6%E3%82%A7%E3%83%AB%E3%82%AB%E3%83%A0-%E3%82%B9%E3%83%88%E3%83%83%E3%83%97-%E3%82%AA%E3%83%B3-%E3%83%90%E3%82%A4/1427781814?i=1427785535",
+    "season": ["fall", "winter"],
+    "weather": ["cloudy", "rainy"],
+    "mood": ["mid"],
+    "country": ["USA"],
+    "city": ["Toccoa"]
+  },
+  {
+    "date": "2027-01-03",
+    "title": "BREEZIN' EASY – TOM SCOTT",
+    "comment": "<p>1978年のアルバム『Intimate Strangers』に収録された、LAのサックス奏者Tom Scottの自作曲。<br>リリコンの伸びやかな音色が風のように抜けていく、メロウなフュージョン。</p><p>Lyricon lines sail over smooth electric keys,<br>A track that cruises the coast with the windows down.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/breezin-easy/201406769?i=201408807",
+    "season": ["summer", "spring"],
+    "weather": ["sunny", "cloudy"],
+    "mood": ["mid"],
+    "country": ["USA"],
+    "city": ["Los Angeles"]
+  },
+  {
+    "date": "2027-01-04",
+    "title": "DONAUESCHINGEN (PETER KRUDER REMIX) – RAINER TRÜBY TRIO & PETER KRUDER",
+    "comment": "<p>1998年の『The K&D Sessions』に収録された、ドイツのRainer Trüby TrioをPeter Kruderが再構築したリミックス。<br>深いベースと煙るような音響がゆっくりと沈み込む、極上のダウンテンポ。</p><p>Deep bass rolls through a slow, smoky haze,<br>A track that flows like a dark river at midnight.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/donaueschingen-peter-kruders-donaudampfschifffahrtsgesellschaftskapit%C3%A4nskaj%C3%BCtenremix/935140892?i=935147873",
+    "season": ["fall", "winter"],
+    "weather": ["cloudy", "rainy"],
+    "mood": ["low", "mid"],
+    "country": ["Germany"],
+    "city": ["Freiburg"]
+  },
+  {
+    "date": "2027-01-05",
+    "title": "RETURN OF THE ORIGINAL ART FORM – HIROSHI + K.U.D.O. FEAT. DJ MILO",
+    "comment": "<p>1988年、藤原ヒロシとK.U.D.O.がDJ Miloを迎え、Major Forceから放った日本産ブレイクビーツの古典。<br>ファンキーなネタを次々とつなぐ、遊び心にあふれたカットアップ・ヒップホップ。</p><p>Chopped-up breaks and scratches collide with joy,<br>A track that throws a block party in Tokyo.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/return-of-the-original-art-form/307388283?i=307388320",
+    "season": ["summer", "spring"],
+    "weather": ["sunny", "cloudy"],
+    "mood": ["high", "mid"],
+    "country": ["Japan"],
+    "city": ["Tokyo"]
+  },
+  {
+    "date": "2027-01-06",
+    "title": "JET – THE COPELAND DAVIS GROUP",
+    "comment": "<p>1975年のアルバム『Smouldering Secrets』に収録された、フロリダのピアニストCopeland Davisが自ら歌う一曲。<br>ミディアム・テンポのグルーヴに伸びやかな歌が乗る、爽快なメロウ・ソウル。</p><p>Warm vocals and bright piano lift off together,<br>A track that climbs above the clouds with ease.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/jet/1313728734?i=1313729017",
+    "season": ["spring", "summer"],
+    "weather": ["sunny", "cloudy"],
+    "mood": ["mid"],
+    "country": ["USA"],
+    "city": ["West Palm Beach"]
+  },
+  {
+    "date": "2027-01-07",
+    "title": "EXOTICA DREAM – NICKELMAN",
+    "comment": "<p>大阪を拠点に活動するビートメイカーNICKELMANの、アルバム『Mangoes II』に収録された一曲。<br>1分あまりの中に南国の白昼夢を閉じ込めた、エキゾチックなインスト・ヒップホップ。</p><p>Hazy tropical loops sway over a dusty beat,<br>A track that ends before the daydream fades.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/exotica-dream/6791543157?i=6791543175",
+    "season": ["summer", "spring"],
+    "weather": ["sunny", "cloudy"],
+    "mood": ["low", "mid"],
+    "country": ["Japan"],
+    "city": ["Osaka"]
+  },
+  {
+    "date": "2027-01-08",
+    "title": "GETTING OVER YOU – HIROSHI FUJIWARA FEAT. TERRY HALL",
+    "comment": "<p>藤原ヒロシがThe SpecialsのTerry Hallをヴォーカルに迎えた、1994年のアルバム『Nothing Much Better To Do』収録曲。<br>憂いを帯びた歌声が静かなビートに溶ける、ほろ苦いダウンテンポ。</p><p>A wistful voice lingers over a hushed, steady beat,<br>A track that lets an old love go, slowly.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/getting-over-you-album-version/1313810611?i=1313811273",
+    "amazon_url": "https://link.amazon/B0hb0US0Z",
+    "season": ["fall", "winter"],
+    "weather": ["rainy", "cloudy"],
+    "mood": ["low", "mid"],
+    "country": ["Japan"],
+    "city": ["Tokyo"]
+  },
+  {
+    "date": "2027-01-09",
+    "title": "A LITTLE BIT OF LOVE – BRENDA RUSSELL",
+    "comment": "<p>シンガーソングライターBrenda Russellの、1979年のデビュー・アルバムに収録。Big Pun「Still Not a Player」のネタとしても有名。<br>優しい歌声ときらめく鍵盤が寄り添う、至福のメロウ・ソウル。</p><p>Glowing keys cradle a tender, honeyed voice,<br>A track that warms the room with just a little love.</p>",
+    "apple_music_embed": "https://embed.music.apple.com/jp/album/%E3%82%A2-%E3%83%AA%E3%83%88%E3%83%AB-%E3%83%93%E3%83%83%E3%83%88-%E3%82%AA%E3%83%B4-%E3%83%A9%E3%83%B4/1444130231?i=1444130259",
+    "season": ["spring", "fall"],
+    "weather": ["sunny", "cloudy"],
+    "mood": ["mid"],
+    "country": ["USA"],
+    "city": ["Los Angeles"]
   }
 ]
